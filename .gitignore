@@ -1,0 +1,5 @@
+# Ignore the following dirs
+venv/
+*pycache*/
+
+
